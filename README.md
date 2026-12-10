@@ -1,6 +1,6 @@
-# PESAWI 2026 — Live Scoreboard
+# Live Sports Scoreboard
 
-A website for tracking live scores during **PESAWI Ke-13 (Pesta Sukan
+Initially, A website for tracking live scores during **PESAWI Ke-13 (Pesta Sukan
 Antara Wilayah) 2026** — Yayasan Sabah's inter-zone sports festival,
 running 3–6 October 2026.
 
